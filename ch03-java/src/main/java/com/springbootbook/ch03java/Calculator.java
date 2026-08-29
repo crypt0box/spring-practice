@@ -26,8 +26,7 @@ public class Calculator {
      * @return num1とnum2の差
      */
     public int subtract(int num1, int num2) {
-        // わざと間違えています
-        int result = num1 + num2;
+        int result = num1 - num2;
         return result;
     }
 }
