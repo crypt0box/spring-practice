@@ -1,0 +1,12 @@
+{
+  "java.jdt.ls.java.home": "/nix/store/4wh2y4asxafwwvcrkxiqjflckix3c1p2-zulu-ca-jdk-25.0.3",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-25",
+      "path": "/nix/store/4wh2y4asxafwwvcrkxiqjflckix3c1p2-zulu-ca-jdk-25.0.3",
+      "default": true
+    }
+  ],
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "automatic"
+}
