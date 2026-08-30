@@ -13,6 +13,21 @@ import org.springframework.web.bind.annotation.RestController;
 import java.util.List;
 import java.util.Optional;
 
+@RestController
+@RequestMapping("/api/idols")
 public class IdolRestController {
+    private final IdolService idolService;
+
+    public IdolRestController(IdolService idolService) {
+        this.idolService = idolService;
+    }
+
+    @GetMapping("/{id}")
+    public IdolResponse searchById(@PathVariable Integer id) {
+        Optional<Idol> idolOptional = idolService.findById(id);
+        IdolResponse idolResponse = idolOptional.map(idol -> IdolResponse.fromEntity(idol))
+                .orElseThrow(() -> new IdolNotFoundException(id));
+        return idolResponse;
+    }
 
 }

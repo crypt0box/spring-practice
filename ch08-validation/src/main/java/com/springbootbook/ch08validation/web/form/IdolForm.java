@@ -10,7 +10,8 @@ import org.hibernate.validator.constraints.Length;
 import java.time.LocalDate;
 
 public record IdolForm(
-
-) {
+        @NotBlank @Length(min = 1, max = 32) String name,
+        @NotNull @Past LocalDate birthday,
+        @NotNull BloodType bloodType) {
 
 }

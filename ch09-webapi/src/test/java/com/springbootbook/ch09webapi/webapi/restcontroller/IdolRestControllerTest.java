@@ -18,6 +18,13 @@ import java.util.Optional;
 
 import static org.mockito.Mockito.*;
 
+@SpringBootTest
+@AutoConfigureRestTestClient
 public class IdolRestControllerTest {
+    @MockitoBean
+    IdolService idolService;
+
+    @Autowired
+    RestTestClient restTestClient;
 
 }

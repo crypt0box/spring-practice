@@ -10,6 +10,13 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.test.context.jdbc.Sql;
 import org.springframework.test.web.servlet.client.RestTestClient;
 
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+@Sql({ "classpath:scheme.sql", "classpath:data.sql" })
+@AutoConfigureRestTestClient
 public class IdolApiIntegrationTest {
+    @Autowired
+    RestTestClient restTestClient;
 
+    @Autowired
+    IdolRepository idolRepository;
 }
